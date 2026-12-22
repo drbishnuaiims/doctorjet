@@ -1,0 +1,26 @@
+.doctorjet-profile-footer {
+  margin-top: 40px;
+  padding: 22px 20px;
+  border-top: 1px solid var(--line, rgba(0, 0, 0, 0.09));
+  color: var(--muted, #596873);
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.doctorjet-profile-footer-inner {
+  display: flex;
+  width: min(1060px, 100%);
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .doctorjet-profile-footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

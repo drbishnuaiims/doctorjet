@@ -523,6 +523,22 @@
            DOCTORJET 404 — JAVASCRIPT
         ========================================= */
 
+        const legacyThittaProfile =
+            "/doctors/dr-thitta-mohanty-pulmonary-medicine-bhubaneswar";
+        const requestPath = window.location.pathname
+            .replace(/index\.html$/i, "")
+            .replace(/\/+$/, "");
+
+        if (requestPath === legacyThittaProfile) {
+            const newProfile = new URL(
+                "/doctors/dr-thitta-mohanty-professor-respiratory-medicine-pgimer-capital-hospital-bhubaneswar/",
+                window.location.origin
+            );
+            newProfile.search = window.location.search;
+            newProfile.hash = window.location.hash;
+            window.location.replace(newProfile.href);
+        }
+
         // Automatically update the copyright year.
         document.getElementById("current-year").textContent =
             new Date().getFullYear();
