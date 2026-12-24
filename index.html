@@ -6706,7 +6706,106 @@ section.cta{
     </div>
 
 </footer>
+<!-- DOCTORJET APPLE UI UPGRADE: paste right after </footer>, before the first <script> below it -->
 
+<!-- Stops two errors in the old script that block the search typing and smooth scrolling -->
+<span class="jet" hidden></span><div class="particles" hidden></div>
+
+<style id="dj-apple-upgrade">
+body{background:#fff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before,body .ambient,body .hero::before,body .dj-stage-grid,body .dj-stage-glow{display:none}
+body .container{width:min(1120px,calc(100% - 40px))}
+body a:focus-visible,body button:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
+
+/* Slim frosted navigation */
+body .nav,body .nav.scrolled{padding:0;background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08);box-shadow:none}
+body .nav .nav-inner{width:min(1120px,calc(100% - 32px));min-height:52px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+body .nav-links a.nav-button{background:#0071e3;border:0;color:#fff!important;padding:6px 13px}
+
+/* Centered hero with the live product stage underneath */
+body .hero{padding:118px 0 40px;background:linear-gradient(#fff 55%,#f5f5f7)}
+body .hero-grid{grid-template-columns:1fr;gap:56px;text-align:center}
+body .hero h1{font-size:clamp(46px,8vw,96px);font-weight:700;line-height:1.02;letter-spacing:-.045em;max-width:900px;margin:0 auto 24px}
+body .gradient{background:none;color:#0071e3;-webkit-text-fill-color:currentColor}
+body .hero-description{font-size:clamp(17px,2vw,22px);line-height:1.45;max-width:660px;margin:0 auto 28px}
+body .dj-social-proof,body .hero-buttons{justify-content:center}
+body .dj-proof-copy{text-align:left}
+body .badge{background:none;border:0;text-transform:none;letter-spacing:0;font-size:15px;margin-bottom:14px}
+body .dj-hero-profile-offer{margin:0 auto 22px;justify-content:center;background:none;border:0;box-shadow:none}
+body .dj-ecosystem-stage{width:100%;max-width:980px;margin:0 auto}
+
+/* Buttons */
+body .btn{font-size:15px;font-weight:500;padding:13px 22px;box-shadow:none}
+body .btn-primary{background:#0071e3;color:#fff}
+body .btn-primary:hover{background:#0077ed;box-shadow:none}
+body .btn-secondary{background:transparent;border:1px solid #0071e3;color:#0071e3}
+body .hero .dj-profile-price-cta{background:#f5f5f7!important;border-color:transparent!important;box-shadow:none}
+
+/* Type rhythm */
+body section.section{padding:104px 0}
+body h2{font-size:clamp(36px,5vw,64px);line-height:1.06;letter-spacing:-.04em}
+body .eyebrow{text-transform:none;letter-spacing:-.01em;font-size:17px;font-weight:600;margin-bottom:10px}
+body .section .section-heading{display:block;text-align:center;margin-bottom:52px}
+body .section-heading p{font-size:19px;line-height:1.45;max-width:600px;margin:18px auto 0}
+
+/* One signature dark stage: the practice tools */
+body section.section.dj-hero-tools{--text:#f5f5f7;--text-strong:#fff;--muted:#a1a1a6;--blue:#2997ff;--line:rgba(255,255,255,.1);--surface:#161617;--shadow-soft:none;--shadow:none;margin:0;padding:104px 0;background:#000;color:#f5f5f7}
+body .dj-hero-tools::before{display:none}
+body .dj-hero-tools .dj-tool-card{border:0;border-radius:28px}
+body .dj-hero-tools .dj-tool-card:hover{transform:none}
+
+/* Flat tiles instead of glass cards */
+body .service,body .testimonial,body .calculator{background:#f5f5f7;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:28px}
+body .dj-idea-section .manifesto{display:block;text-align:center;max-width:900px;margin:0 auto 112px}
+body .manifesto-number{display:none}
+body .manifesto-text{font-size:clamp(26px,3.6vw,44px);font-weight:600;line-height:1.22;letter-spacing:-.03em}
+body .dj-idea-section .services{grid-template-columns:repeat(6,1fr);gap:16px}
+body .dj-idea-section .service{grid-column:span 2;min-height:250px;padding:32px;display:flex;flex-direction:column;justify-content:flex-end}
+body .dj-idea-section .service:nth-child(1),body .dj-idea-section .service:nth-child(4){grid-column:span 4}
+body .dj-idea-section .service:nth-child(n+5){grid-column:span 3}
+body .dj-idea-section .service:nth-child(1){background:#000;--text-strong:#fff;--muted:#a1a1a6}
+body .dj-idea-section .service h3{font-size:28px;letter-spacing:-.03em}
+body .dj-idea-section .service p{font-size:15px;max-width:380px}
+body .service-number{display:none}
+
+body .google-section,body .mockup-section,body #process + .section{background:#f5f5f7}
+body section.mockup-section{padding-top:0}
+body #process + .section .testimonial{background:#fff;padding:44px}
+body .testimonial p{font-size:24px;font-weight:600;line-height:1.35}
+body .google-card{background:#fff;border:0;box-shadow:0 30px 80px rgba(0,0,0,.1)}
+
+/* Pricing, process, FAQ */
+body .calculator{padding:clamp(22px,5vw,60px)}
+body .calc-option{background:#fff;border:2px solid transparent;border-radius:16px}
+body .calc-option.active{border-color:#0071e3;background:#fff}
+body .calc-title{font-size:16px}
+body .calc-desc{font-size:12px}
+body .price{color:var(--text-strong);letter-spacing:-.04em}
+body .process{border:0;gap:28px}
+body .step{border:0;border-top:2px solid #1d1d1f;margin:0;padding:24px 0}
+body .step-number{margin-bottom:28px;font-size:13px}
+body .step h3{font-size:24px}
+body .step p{font-size:15px}
+body .faq-question{font-size:19px;font-weight:600}
+body .faq-answer p{font-size:16px}
+
+/* Closing call to action */
+body .cta-box{--text-strong:#fff;--muted:#a1a1a6;--blue:#2997ff;background:#000;border:0;box-shadow:none;padding:110px 24px}
+body .cta-box::before{display:none}
+body footer{background:#f5f5f7}
+
+@media(max-width:1000px){
+  body .dj-idea-section .services .service.service{grid-column:1/-1}
+}
+@media(max-width:680px){
+  body section.section,body section.section.dj-hero-tools{padding:64px 0}
+  body section.mockup-section{padding-top:0}
+  body .hero{padding-top:92px}
+  body .hero-grid{gap:28px}
+  body .dj-idea-section .manifesto{margin-bottom:64px}
+  body .dj-idea-section .service{min-height:200px;padding:26px}
+}
+</style>
 
 <script>
 
