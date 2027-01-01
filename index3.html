@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BFG6XJ5J4V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BFG6XJ5J4V');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoctorJet: Get found on Google, Gemini and ChatGPT</title>
+<meta name="description" content="Websites, search and AI visibility, digital prescriptions and WhatsApp booking for doctors, clinics, hospitals, pharmacies and labs.">
+<link rel="icon" href="./assets/favicon_io/favicon.ico">
+<link rel="apple-touch-icon" href="./assets/favicon_io/apple-touch-icon.png">
+<link rel="manifest" href="./assets/favicon_io/site.webmanifest">
+<style>
+:root { --ink:#1d1d1f; --muted:#5f5f66; --blue:#0071e3; --soft:#f5f5f7; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:70px; }
+body { font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Arial,sans-serif; color:var(--ink); background:#fff; overflow-x:hidden; }
+a { color:inherit; text-decoration:none; }
+h1,h2,h3 { letter-spacing:-.035em; line-height:1.1; }
+h2 { font-size:clamp(32px,5vw,58px); text-align:center; margin-bottom:40px; }
+section { padding:90px 20px; }
+.wrap { max-width:1080px; margin:auto; }
+[hidden] { display:none !important; }
+
+nav { position:sticky; top:0; z-index:10; display:flex; gap:18px; align-items:center; padding:10px max(16px,calc(50% - 540px)); background:rgba(255,255,255,.82); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid #0001; }
+.logo { display:flex; align-items:center; gap:8px; font-weight:800; margin-right:auto; }
+.logo img { width:30px; height:30px; }
+nav .link { font-size:13px; color:var(--muted); }
+select#who { font:600 13px inherit; padding:8px 12px; border:0; border-radius:99px; background:#e8f2ff; color:#0062c4; }
+
+.btn { display:inline-block; border:0; border-radius:99px; padding:13px 22px; font:600 15px inherit; cursor:pointer; background:var(--blue); color:#fff; transition:transform .2s; }
+.btn:hover { transform:translateY(-2px); }
+.btn.alt { background:var(--soft); color:var(--blue); }
+.actions { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+
+.hero { position:relative; text-align:center; overflow:hidden; }
+.hero::before { content:""; position:absolute; inset:-20%; background:radial-gradient(circle at 20% 30%,#2997ff55,transparent 30%),radial-gradient(circle at 80% 35%,#bf5af255,transparent 30%),radial-gradient(circle at 50% 80%,#ff9f0a44,transparent 30%); animation:drift 10s ease-in-out infinite alternate; }
+@keyframes drift { to { transform:translate(5%,4%) scale(1.1); } }
+.hero .wrap { position:relative; }
+h1 { font-size:clamp(38px,7vw,82px); }
+.shine { display:inline-block; padding-bottom:.08em; background:linear-gradient(90deg,#0071e3,#af52de,#ff375f,#ff9f0a,#0071e3) 0/300%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:shine 7s linear infinite; }
+@keyframes shine { to { background-position:300%; } }
+.lead { max-width:620px; margin:22px auto 28px; font-size:20px; color:var(--muted); }
+.demo { max-width:620px; margin:50px auto 0; padding:22px; border-radius:30px; background:#ffffffcc; box-shadow:0 35px 80px #3c288c2b; text-align:left; }
+.tabs { display:flex; gap:6px; margin-bottom:12px; }
+.tabs button { border:0; border-radius:99px; padding:8px 16px; font-weight:600; cursor:pointer; background:#eee; color:var(--ink); }
+.tabs button[aria-pressed=true] { background:var(--ink); color:#fff; }
+.ask { min-height:56px; padding:15px 20px; border-radius:18px; background:#fff; }
+.ask::after { content:"|"; color:var(--blue); animation:blink .8s steps(2) infinite; }
+@keyframes blink { 50% { opacity:0; } }
+.answer { margin:12px 0; padding:18px; border-radius:20px; background:linear-gradient(120deg,#e5f2ff,#f6e8ff); }
+.answer.pop, .tile.pop { animation:pop .6s both; }
+@keyframes pop { from { opacity:0; transform:translateY(16px); } }
+.demo small { color:#77777c; }
+
+.bento { display:grid; grid-template-columns:repeat(6,1fr); gap:16px; }
+.tile { grid-column:span 2; min-height:260px; padding:32px; border-radius:30px; color:#fff; display:flex; flex-direction:column; justify-content:space-between; }
+.tile:nth-child(1), .tile:nth-child(4) { grid-column:span 4; }
+.tile:nth-child(1) { background:linear-gradient(140deg,#0051c7,#7b2ff7); }
+.tile:nth-child(2) { background:linear-gradient(140deg,#d6005f,#d9480f); }
+.tile:nth-child(3) { background:linear-gradient(140deg,#08745c,#0a7ea4); }
+.tile:nth-child(4) { background:#000; }
+.tile b { font-size:48px; }
+.tile h3 { font-size:28px; margin-bottom:8px; }
+
+.story { background:#000; }
+.story p { max-width:940px; margin:auto; text-align:center; font-size:clamp(28px,4.5vw,54px); font-weight:700; line-height:1.25; color:#a1a1a6; }
+.story mark { color:#fff; background:linear-gradient(90deg,#0071e3,#af52de) 0 95%/100% .14em no-repeat; }
+
+.soft { background:var(--soft); }
+.options { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:10px; }
+.options label { display:flex; gap:10px; padding:18px; border-radius:16px; background:#fff; border:2px solid transparent; cursor:pointer; }
+.options label:has(:checked) { border-color:var(--blue); }
+.total { text-align:center; margin:30px 0 16px; }
+.total strong { display:block; font-size:56px; color:var(--blue); }
+.steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:24px; }
+.steps div { border-top:3px solid var(--ink); padding-top:18px; }
+.banner { border-radius:32px; padding:60px 24px; text-align:center; background:linear-gradient(130deg,#ffe8c7,#ffd9ec,#dbe8ff); }
+.banner h2 { margin-bottom:16px; }
+.banner p { margin-bottom:20px; }
+.banner input { max-width:360px; margin:0 auto 16px; }
+details { max-width:780px; margin:auto; border-top:1px solid #ddd; padding:20px 0; }
+summary { font-weight:600; font-size:18px; cursor:pointer; }
+details p { margin-top:10px; color:var(--muted); }
+footer { padding:36px 20px; text-align:center; background:var(--soft); color:var(--muted); font-size:13px; }
+
+dialog { margin:auto; width:min(640px,94vw); max-height:90vh; border:0; border-radius:26px; padding:28px; }
+dialog::backdrop { background:#090e1499; backdrop-filter:blur(8px); }
+dialog h3 { font-size:26px; margin-bottom:18px; }
+.close { float:right; border:0; background:var(--soft); width:34px; height:34px; border-radius:50%; font-size:20px; cursor:pointer; }
+.fields { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+input:not([type=checkbox]), dialog select, textarea { display:block; width:100%; padding:12px; border:1px solid #d2d2d7; border-radius:12px; font:inherit; background:#fff; }
+.full { grid-column:1/-1; }
+fieldset { border:0; display:flex; flex-wrap:wrap; gap:8px 18px; }
+.status { margin-top:10px; font-size:13px; color:var(--muted); }
+.trap { position:absolute; left:-9999px; }
+
+@media (max-width:760px) {
+  nav .link { display:none; }
+  section { padding:60px 16px; }
+  .tile.tile { grid-column:1/-1; }
+  .fields { grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#top"><img src="./assets/doctorjet_logo.png" alt="">DOCTORJET</a>
+  <a class="link" href="#services">Services</a>
+  <a class="link" href="#estimate">Pricing</a>
+  <a class="link" href="#refer">Refer</a>
+  <select id="who" aria-label="I am a">
+    <option value="Doctor">I’m a doctor</option>
+    <option value="Clinic">I’m a clinic</option>
+    <option value="Hospital">I’m a hospital</option>
+    <option value="Pharmacy">I’m a pharmacy</option>
+    <option value="Lab">I’m a lab</option>
+  </select>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1><span id="name">Doctors</span> use DoctorJet to<br><span class="shine" id="rotate">get found on ChatGPT.</span></h1>
+    <p class="lead" id="lead">Your own website, search and AI visibility, WhatsApp appointments and digital prescriptions.</p>
+    <div class="actions">
+      <button class="btn" data-open="leadDialog">Launch my practice</button>
+      <button class="btn alt" data-open="profileDialog">Get a profile for ₹99/month</button>
+    </div>
+    <div class="demo">
+      <div class="tabs"><button aria-pressed="true">Google</button><button aria-pressed="false">Gemini</button><button aria-pressed="false">ChatGPT</button></div>
+      <div class="ask" id="query">Best cardiologist near me</div>
+      <div class="answer" id="answer"><strong id="result">Dr. Your Name</strong><br><span id="info">Cardiologist · Open today · Book on WhatsApp</span></div>
+      <small>Illustration only. Search and AI results vary.</small>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 id="title">Doctors use DoctorJet for this.</h2>
+    <div class="bento" id="bento">
+      <article class="tile"><b>✦</b><div><h3>Be found on AI and Google</h3><p>Clear pages that help Google, Gemini and ChatGPT understand your expertise.</p></div></article>
+      <article class="tile"><b>💬</b><div><h3>WhatsApp booking</h3><p>Patients pick a slot and send the request to your WhatsApp.</p></div></article>
+      <article class="tile"><b>℞</b><div><h3>Digital prescriptions</h3><p>Inside your website or on Android and iOS, with shareable PDFs.</p></div></article>
+      <article class="tile"><b>🌐</b><div><h3>Your website and QR profile</h3><p>Qualifications, timings and services under your own name.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <p>Your patients <mark>ask Google.</mark> They <mark>ask Gemini.</mark> They <mark>ask ChatGPT.</mark> Give them <mark>clear facts about you.</mark></p>
+</section>
+
+<section class="soft" id="estimate">
+  <div class="wrap">
+    <h2>Build your DoctorJet.</h2>
+    <div class="options">
+      <label><input type="checkbox" checked disabled>DoctorJet profile, ₹99/month</label>
+      <label><input type="checkbox" data-price="12600">Professional website, ₹12,600</label>
+      <label><input type="checkbox" data-price="4900">Google optimisation, ₹4,900</label>
+      <label><input type="checkbox" data-price="5600">Appointment system, ₹5,600</label>
+      <label><input type="checkbox" data-price="5600">Digital prescription, ₹5,600</label>
+      <label><input type="checkbox" data-price="3500">WhatsApp integration, ₹3,500</label>
+      <label><input type="checkbox" data-price="7000">Professional content, ₹7,000</label>
+    </div>
+    <div class="total"><strong id="total">₹0</strong>one-time, plus ₹99/month profile. Indicative; final quote depends on scope.</div>
+    <div class="actions"><button class="btn" data-open="leadDialog">Launch my project</button></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>From zero to online.</h2>
+    <div class="steps">
+      <div><h3>1. Understand</h3><p>Your speciality, audience and goals.</p></div>
+      <div><h3>2. Design</h3><p>Your identity and patient journey.</p></div>
+      <div><h3>3. Build</h3><p>A fast, responsive, search-friendly site.</p></div>
+      <div><h3>4. Launch</h3><p>Your practice goes live.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="refer">
+  <div class="wrap banner">
+    <h2>Know someone who should be found?</h2>
+    <p>Refer a doctor, clinic, hospital, pharmacy or lab. Ask us about referral rewards.</p>
+    <input id="referrer" placeholder="Your name or clinic name" aria-label="Your name or clinic name">
+    <div class="actions">
+      <a class="btn" id="share" target="_blank" rel="noopener" href="https://wa.me/">Share on WhatsApp</a>
+      <button class="btn alt" id="copy">Copy referral link</button>
+    </div>
+    <p class="status" id="copied" aria-live="polite"></p>
+  </div>
+</section>
+
+<section>
+  <h2>Before take-off.</h2>
+  <details><summary>How long does a website take?</summary><p>Most doctor websites can launch in about 7 to 14 working days, depending on content and integrations.</p></details>
+  <details><summary>Do you handle domain and hosting?</summary><p>Yes. Domain setup, hosting, SSL and deployment can be part of the project.</p></details>
+  <details><summary>Do you provide ongoing support?</summary><p>Yes. Maintenance, content updates and SEO can be provided after launch.</p></details>
+  <details><summary>Can you guarantee I appear in ChatGPT or Google?</summary><p>No one can guarantee placement. We build clear pages that make you easier to find and understand.</p></details>
+</section>
+</main>
+
+<footer>© 2026 DoctorJet. All rights reserved. · <a href="mailto:hello@doctorjet.in">hello@doctorjet.in</a></footer>
+
+<dialog id="leadDialog">
+  <button class="close" aria-label="Close">×</button>
+  <h3>Tell us what you want to build.</h3>
+  <form method="POST" target="leadFrame">
+    <input type="hidden" name="Source" value="DoctorJet Website">
+    <input type="hidden" name="Form Type" value="Service Enquiry">
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fields">
+      <input name="Doctor Name" placeholder="Doctor name *" required>
+      <input name="Specialty" placeholder="Specialty *" required>
+      <input name="Phone / WhatsApp" type="tel" placeholder="WhatsApp / phone *" required>
+      <input name="Email" type="email" placeholder="Email *" required>
+      <input name="City" placeholder="City">
+      <select name="Budget Range" aria-label="Budget range"><option value="Not decided">Budget: not decided</option><option>Under ₹25,000</option><option>₹25,000–₹50,000</option><option>₹50,000–₹1,00,000</option><option>Above ₹1,00,000</option></select>
+      <fieldset class="full"><legend>Services interested in *</legend>
+        <label><input type="checkbox" name="Services" value="Professional Website"> Website</label>
+        <label><input type="checkbox" name="Services" value="Google Visibility"> Google visibility</label>
+        <label><input type="checkbox" name="Services" value="Appointment Booking"> Booking</label>
+        <label><input type="checkbox" name="Services" value="Digital Prescription"> Digital prescription</label>
+        <label><input type="checkbox" name="Services" value="Doctor Android App"> Android app</label>
+        <label><input type="checkbox" name="Services" value="Doctor iOS App"> iOS app</label>
+      </fieldset>
+      <textarea class="full" name="Requirements" placeholder="What do you need?"></textarea>
+    </div>
+    <button class="btn">Request a consultation</button>
+    <p class="status" aria-live="polite"></p>
+  </form>
+  <iframe name="leadFrame" hidden title="Enquiry submission"></iframe>
+</dialog>
+
+<dialog id="profileDialog">
+  <button class="close" aria-label="Close">×</button>
+  <h3>Get your DoctorJet profile.</h3>
+  <form method="POST" target="profileFrame">
+    <input type="hidden" name="Source" value="DoctorJet Website">
+    <input type="hidden" name="Form Type" value="DoctorJet Profile Request">
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fields">
+      <select class="full" name="Profile Type" id="profileType" aria-label="Profile type" required><option>Doctor</option><option>Clinic</option><option>Pharmacy</option><option>Hospital</option><option>Lab</option></select>
+      <input name="Name / Organisation" placeholder="Name / organisation *" required>
+      <input name="Phone / WhatsApp" type="tel" placeholder="WhatsApp / phone *" required>
+      <input name="Email" type="email" placeholder="Email *" required>
+      <input name="City" placeholder="City *" required>
+      <input name="Specialty / Category" placeholder="Specialty / category">
+      <input name="Existing Website" type="url" placeholder="Existing website (https://…)">
+      <fieldset class="full"><legend>What would you like? *</legend>
+        <label><input type="checkbox" name="Services" value="DoctorJet Profile"> Profile</label>
+        <label><input type="checkbox" name="Services" value="QR Code"> QR code</label>
+        <label><input type="checkbox" name="Services" value="Appointment / Booking"> Booking</label>
+        <label><input type="checkbox" name="Services" value="Website"> Website</label>
+      </fieldset>
+      <textarea class="full" name="Requirements" placeholder="Additional details"></textarea>
+    </div>
+    <button class="btn">Request profile</button>
+    <p class="status" aria-live="polite"></p>
+  </form>
+  <iframe name="profileFrame" hidden title="Profile submission"></iframe>
+</dialog>
+
+<script>
+const FORM_URL = "https://script.google.com/macros/s/AKfycbzTJnOKhqH-dr-WAv1qXyABoy_c9OsDunEUYFZjZXUeaWmKrh6-lzp99IZ-TDb_DKN5RQ/exec";
+const $ = (id) => document.getElementById(id);
+const all = (selector) => document.querySelectorAll(selector);
+const AI = (you) => ["✦", "Be found on AI and Google", `Clear pages that help Google, Gemini and ChatGPT understand ${you}.`];
+
+const audiences = {
+  Doctor: {
+    name: "Doctors", phrases: ["get found on ChatGPT.", "book via WhatsApp.", "write digital prescriptions."],
+    lead: "Your own website, search and AI visibility, WhatsApp appointments and digital prescriptions.",
+    query: "Best cardiologist near me", result: "Dr. Your Name", info: "Cardiologist · Open today · Book on WhatsApp",
+    tiles: [AI("your expertise"), ["💬", "WhatsApp booking", "Patients pick a slot and send the request to your WhatsApp."], ["℞", "Digital prescriptions", "Inside your website or on Android and iOS, with shareable PDFs."], ["🌐", "Your website and QR profile", "Qualifications, timings and services under your own name."]]
+  },
+  Clinic: {
+    name: "Clinics", phrases: ["fill their calendars.", "get found on Gemini.", "showcase every doctor."],
+    lead: "A clinic website, online booking and local visibility for your whole team.",
+    query: "Skin clinic open this evening", result: "Your Clinic", info: "6 PM to 9 PM · Book on WhatsApp",
+    tiles: [["🏥", "Your clinic website", "Doctors, treatments, timings and directions in one place."], ["💬", "WhatsApp booking", "Take requests by doctor, date and time."], ["℞", "Digital prescriptions", "Consistent, branded prescriptions for your clinic."], AI("your clinic")]
+  },
+  Hospital: {
+    name: "Hospitals", phrases: ["guide every patient.", "list every speciality.", "get found on Google."],
+    lead: "Department pages, doctor directories and enquiry routes patients can follow.",
+    query: "Multispeciality hospital near me", result: "Your Hospital", info: "Emergency · Departments · Enquiries",
+    tiles: [["🏨", "Department pages", "Give each speciality a clear home."], ["🩺", "Doctor directory", "Help patients choose a consultant."], ["💬", "Appointment routing", "Send requests to the right desk."], AI("your services")]
+  },
+  Pharmacy: {
+    name: "Pharmacies", phrases: ["take WhatsApp orders.", "show they are open.", "get found nearby."],
+    lead: "Show your hours and location, and let customers send prescriptions on WhatsApp.",
+    query: "Pharmacy open now near me", result: "Your Pharmacy", info: "Open now · Order on WhatsApp",
+    tiles: [["💊", "WhatsApp orders", "Customers send a prescription photo and you confirm."], ["📍", "Nearby discovery", "Help people find your address and hours."], ["🛵", "Delivery requests", "Collect address and timing in one message."], AI("your pharmacy")]
+  },
+  Lab: {
+    name: "Labs", phrases: ["book home collection.", "list every test.", "get found on ChatGPT."],
+    lead: "A searchable test menu, home collection requests and WhatsApp enquiries.",
+    query: "Blood test at home today", result: "Your Diagnostics Lab", info: "Home collection · Book on WhatsApp",
+    tiles: [["🧪", "Test and package menu", "Show tests, preparation and prices clearly."], ["🏠", "Home collection", "Collect address and slot on WhatsApp."], ["📄", "Report enquiries", "One clear way to ask for reports."], AI("your lab")]
+  }
+};
+
+// Personalised content
+let current = audiences.Doctor, phrase = 0, engine = 0, typing;
+const tabs = all(".tabs button");
+
+function replay(element) {
+  element.classList.remove("pop");
+  void element.offsetWidth;
+  element.classList.add("pop");
+}
+
+function search() {
+  clearInterval(typing);
+  tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", i === engine));
+  let length = 0;
+  typing = setInterval(() => {
+    $("query").textContent = current.query.slice(0, ++length);
+    if (length >= current.query.length) { clearInterval(typing); replay($("answer")); }
+  }, 45);
+}
+
+$("who").onchange = (event) => {
+  current = audiences[event.target.value];
+  phrase = 0;
+  $("name").textContent = current.name;
+  $("rotate").textContent = current.phrases[0];
+  $("title").textContent = `${current.name} use DoctorJet for this.`;
+  ["lead", "result", "info"].forEach((key) => $(key).textContent = current[key]);
+  $("bento").innerHTML = current.tiles.map(([icon, title, text]) =>
+    `<article class="tile pop"><b>${icon}</b><div><h3>${title}</h3><p>${text}</p></div></article>`).join("");
+  $("profileType").value = event.target.value;
+  search();
+};
+
+tabs.forEach((tab, i) => tab.onclick = () => { engine = i; search(); });
+setInterval(() => { phrase = (phrase + 1) % current.phrases.length; $("rotate").textContent = current.phrases[phrase]; }, 3000);
+setInterval(() => { engine = (engine + 1) % tabs.length; search(); }, 6000);
+
+// Price estimator
+const priced = all("[data-price]");
+priced.forEach((box) => box.onchange = () => {
+  const total = [...priced].filter((b) => b.checked).reduce((sum, b) => sum + Number(b.dataset.price), 0);
+  $("total").textContent = "₹" + total.toLocaleString("en-IN");
+});
+
+// Referral link
+function referralLink() {
+  const url = new URL(location.protocol.startsWith("http") ? location.origin + location.pathname : "https://doctorjet.in/");
+  const name = $("referrer").value.trim();
+  if (name) url.searchParams.set("ref", name);
+  return url.href;
+}
+function updateShare() {
+  $("share").href = "https://wa.me/?text=" + encodeURIComponent("Take a look at DoctorJet: " + referralLink());
+}
+$("referrer").oninput = updateShare;
+$("copy").onclick = () => navigator.clipboard.writeText(referralLink())
+  .then(() => $("copied").textContent = "Referral link copied.")
+  .catch(() => $("copied").textContent = referralLink());
+updateShare();
+
+// Dialogs and forms
+all("[data-open]").forEach((button) => button.onclick = () => $(button.dataset.open).showModal());
+all(".close").forEach((button) => button.onclick = () => button.closest("dialog").close());
+
+const referredBy = new URLSearchParams(location.search).get("ref");
+
+all("dialog form").forEach((form) => {
+  const status = form.querySelector(".status");
+  const submit = form.querySelector(".btn");
+  let sending = false;
+
+  form.action = FORM_URL;
+  if (referredBy) {
+    const field = Object.assign(document.createElement("input"), { type: "hidden", name: "Referred By", value: referredBy });
+    form.append(field);
+  }
+
+  form.onsubmit = (event) => {
+    if (form.elements.website.value) return event.preventDefault();
+    if (!form.querySelector("[name=Services]:checked")) {
+      event.preventDefault();
+      status.textContent = "Please select at least one service.";
+      return;
+    }
+    sending = true;
+    submit.disabled = true;
+    status.textContent = "Submitting your request…";
+  };
+
+  form.nextElementSibling.onload = () => {
+    if (!sending) return;
+    sending = false;
+    submit.disabled = false;
+    form.reset();
+    status.textContent = "Request submitted. The DoctorJet team will contact you shortly.";
+  };
+});
+</script>
+</body>
+</html>
